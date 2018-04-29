@@ -4,19 +4,21 @@ User-friendly infrastructure for Scilla
 
 ### Language front-end
 
-[ ] Parser errors
-  [ ] Show line number and affected region
+* [ ] Parser errors
+  * [ ] Show line number and affected region
 
 ### Editors
 
-[ ]  Emacs mode
-  [ ] Highlighting
-  [ ] Formatter
-  [ ] Symbol completion
-[ ] Atom mode
-  [ ] Highlighting
-  [ ] Formatter
-  [ ] Symbol completion
+* [ ]  Emacs mode
+  * [ ] Highlighting
+  * [ ] Formatter
+  * [ ] Symbol completion
+* [ ] Atom mode
+  * [ ] Highlighting
+  * [ ] Formatter
+  * [ ] Symbol completion
 
 ## Interoperability with other frameworks
 
+* [ ] Compiler into EVM
+* [ ] Compiler into Michelson
