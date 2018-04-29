@@ -1,4 +1,5 @@
 ## Interaction with the Back-end
 
-* [ ] State serialization
-* [ ] Message serialization
+* [ ] Interaction with the blockchain
+* [ ] Serializing state
+* [ ] Searialising messages
