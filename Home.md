@@ -9,8 +9,9 @@ Things to implement next.
 * [Project Infrastructure and Development Process](Project-Infrastructure)
 * [Features and Utilities](Basic-Features-and-Utilities)
 * [Language Design](Language-Design)
-* [Deployment on Zilliqa](Deployment-on-Zilliqa)
 * [Analysis and Verification](Analysis-and-Verification)
+* [Deployment on Zilliqa](Deployment-on-Zilliqa)
+
 
 ## Technical specification
 
