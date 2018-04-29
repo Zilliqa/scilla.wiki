@@ -12,6 +12,6 @@ Things to implement next.
 
 ## Technical specification
 
-A hyperlinked document is coming soon. An incomplete draft in PDF is [here]()
+A hyperlinked document is coming soon. An incomplete draft in PDF is [here]().
 
 
