@@ -1,6 +1,8 @@
 ## Basic analyses
 
 * [ ] Type checker
+* [ ] Termination checker
+* [ ] Resource analyser
 
 ## Verification and Analysis
 
