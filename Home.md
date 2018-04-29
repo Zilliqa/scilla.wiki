@@ -7,7 +7,7 @@ This wiki collects the related specification documents and tutorials. It also ou
 Things to implement next. 
 
 * [Project Infrastructure and Development Process](Project-Infrastructure)
-* [Basic Features and Utilities](Basic-Features-and-Utilities)
+* [Features and Utilities](Basic-Features-and-Utilities)
 * [Language Design](Language-Design)
 * [Deployment on Zilliqa](Deployment-on-Zilliqa)
 * [Analysis-and-Verification](Analysis-and-Verification)
