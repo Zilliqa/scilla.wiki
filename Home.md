@@ -16,6 +16,6 @@ Things to implement next.
 
 A hyperlinked document is coming soon. 
 
-* An incomplete draft in PDF is [here](https://github.com/ilyasergey/scilla/blob/master/docs/scilla-spec.pdf).
+* [Language specification](https://github.com/ilyasergey/scilla/blob/master/docs/scilla-spec.pdf) (WIP)
 * [Position paper](https://arxiv.org/abs/1801.00687)
 * [A paper with more examples](https://github.com/ilyasergey/scilla/blob/master/docs/temporal-isola18.pdf)
