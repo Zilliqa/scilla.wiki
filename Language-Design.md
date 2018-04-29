@@ -1,22 +1,27 @@
 Scilla Language Design
 
-## Front-End Compiler
+## Basic stuff
+
+### Parsing
 
 * [X] Basic lexer
 * [X] Parser for expressions
   * [X] Basic expressions
   * [X] Pattern matching
   * [ ] Constants
-* [ ] Parser for statements
-  * [ ] Basic control flow
-* [ ] Parser for the contract layout
-* [ ] Parser for libraries
+* [X] Parser for statements
 
-## Interpreter
+## Advanced language mechanisms
+
+* [ ] Support for user-defined ADTs
+  * [ ] Generator for primitive recursors
+
+## Semantics
 
 * [ ] Executing expressions
   * [ ] CEK-like formalism
+* [ ] Execution statements
+  * [ ] Parsing input state
+  * [ ] Exception handling
 * [ ] Implementation of hashing
-* [ ] Interaction with the blockchain
-* [ ] Serializing state
-* [ ] Searialising messages
+
