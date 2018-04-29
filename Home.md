@@ -1,4 +1,6 @@
-Scilla is an intermediate language for stateful message-passing smart contracts.
+# Scilla: A Smart Contract Intermediate Level Language
+
+This wiki collects the related specification documents and tutorials. It also outlines the current project development status.
 
 ## Roadmap 
 
