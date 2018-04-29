@@ -10,7 +10,7 @@ Things to implement next.
 * [Features and Utilities](Basic-Features-and-Utilities)
 * [Language Design](Language-Design)
 * [Deployment on Zilliqa](Deployment-on-Zilliqa)
-* [Analysis-and-Verification](Analysis-and-Verification)
+* [Analysis and Verification](Analysis-and-Verification)
 
 ## Technical specification
 
