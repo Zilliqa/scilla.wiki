@@ -1,3 +1,56 @@
-For built-in data types and operations on them, check the following [implementation](https://github.com/Zilliqa/scilla/blob/master/src/lang/eval/BuiltIns.ml).
+Here we enumerate the built-in data types and their operations, as well as the standard library.
+
+## Primitive types
+
+For built-in primitive data types and operations on them, check the following [implementation](https://github.com/Zilliqa/scilla/blob/master/src/lang/eval/BuiltIns.ml).
 
 Textual description is coming soon.
+
+### Built-in operations to be implemented
+
+#### Strings
+
+* String concatenation
+* Take prefix/suffix
+* ???
+
+#### Hashes
+
+* ...
+
+## Algebraic Data Types
+
+### Recursion primitives
+
+At the moment, Scilla features the following folding principles (structural recursion primitives) for `Nat`s and `List`s:
+
+```
+nat_fold : forall 'T, ('T -> Nat -> 'T) -> 'T -> Nat -> 'T
+list_foldl: forall 'A . forall 'B . ('B -> 'A -> 'B) -> 'B -> (List 'A) -> 'B
+list_foldr: forall 'A . forall 'B . ('A -> 'B -> 'B) -> 'B -> (List 'A) -> 'B
+```
+
+Check the [Tutorial](https://github.com/Zilliqa/scilla/wiki/Folds) for more intuition and examples.
+
+### Derived standard library
+
+Here we enumerate a series of functions, which are implemented as a part of the standard library via the built-in functions and recursion primitives. Those are going to be verified and made available for any Scilla program, so the clients wouldn't have to reinvent a wheel every time.
+
+* `list_map`
+* `list_filter`
+* `replicate`
+* `list_eq` (should take a function for equality)
+* `sort` (should take a function for sorting, quadratic-complexity sort can be implemented via folds)
+* `nat_to_int`
+* More intuition can be taken from [OCaml Libraries](https://caml.inria.fr/pub/docs/manual-ocaml/libref/List.html)
+
+## Operations on `Map`s
+
+At the moment the following built-in operations are provided
+
+* `put`
+* `get`
+* `remove`
+* `contains`
+
+TODO: Implement iterators over maps -- what are they?
