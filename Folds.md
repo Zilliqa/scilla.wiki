@@ -65,6 +65,8 @@ These implementations are now ported to Scilla as a single uniform `fold` (since
 
 ## Folds for built-in ADTs
 
+[Implementation](https://github.com/Zilliqa/scilla/blob/master/src/lang/eval/Recursion.ml)
+
 ### Natural numbers
 
 `Nat` comes with two folds: `nat_foldl` and `nat_foldr`, which are identical in semantics to the OCaml examples above.
