@@ -4,15 +4,7 @@ This wiki collects the related specification documents and tutorials. It also ou
 
 ## Elements of Scilla Specification
 
-## Roadmap 
-
-Things to implement next. 
-
-* [Project Infrastructure and Development Process](Project-Infrastructure)
-* [Features and Utilities](Basic-Features-and-Utilities)
-* [Language Design](Language-Design)
-* [Analysis and Verification](Analysis-and-Verification)
-* [Deployment on Zilliqa](Deployment-on-Zilliqa)
+* [Itemised list of language aspects and features](Roadmap)
 
 ## Related documents
 
