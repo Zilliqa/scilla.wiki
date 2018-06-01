@@ -1,6 +1,6 @@
 Detailed roadmap. For outstanding issues, check Scilla [Issue Tracker](https://github.com/Zilliqa/scilla/issues). 
 
-## Language basics
+## Language Basics
 
 ### Syntax
 * [X] Lexer
@@ -8,13 +8,18 @@ Detailed roadmap. For outstanding issues, check Scilla [Issue Tracker](https://g
   * [X] Basic expressions
   * [X] Statements and Contracts
 
-## Runtime Semantics
+### Runtime Semantics
 
-* [X] Expression evaluator
-* [X] Implementation of hashing
-* [X] Evaluation for statements and message handling
+* [X] Expression evaluator ([specification](https://github.com/Zilliqa/scilla/wiki/Semantics))
+* [X] Built-in primitives and hashing ([specification](https://github.com/Zilliqa/scilla/wiki/Scilla-Built-Ins))
+* [X] Evaluation for statements and message handling ([specification](https://github.com/Zilliqa/scilla/wiki/Semantics))
 * [ ] Runtime type operators (polymorphic lambdas etc)
 * [ ] Support for fixpoints (see the [documentation](https://github.com/Zilliqa/scilla/wiki/Folds))
+
+### Automated verification and analysis
+* [ ] Type checker ([specification](https://github.com/Zilliqa/scilla/wiki/Type-System))
+* [ ] Termination checker
+* [ ] Resource analyser
 
 ## Advanced language mechanisms
 * [ ] Better cryptographic primitives (see the [discussion](https://github.com/Zilliqa/scilla/wiki/Crypto))
