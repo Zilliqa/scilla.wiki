@@ -16,18 +16,27 @@ Detailed roadmap. For outstanding issues, check Scilla [Issue Tracker](https://g
 * [ ] Runtime type operators (polymorphic lambdas etc)
 * [ ] Support for fixpoints (see the [documentation](https://github.com/Zilliqa/scilla/wiki/Folds))
 
-### Automated verification and analysis
+### Basic verification and analysis
 * [ ] Type checker ([specification](https://github.com/Zilliqa/scilla/wiki/Type-System))
 * [ ] Termination checker
 * [ ] Resource analyser
+
+## Interaction with Zilliqa back-end
+* [X] Serializing state
+* [X] Searialising messages
+* [X] Verifying components input messages
+
 
 ## Advanced language mechanisms
 * [ ] Better cryptographic primitives (see the [discussion](https://github.com/Zilliqa/scilla/wiki/Crypto))
 * [ ] Support for user-defined Algebraic Data Tepes
   * [ ] Generator for folds
 
-## Interoperability with other frameworks
+## Advanced Verification and Analysis
+* [ ] Extraction of programs into Coq for [Scilla-Coq](https://github.com/ilyasergey/scilla-coq)
+* [ ] Synthesis from Scilla-Coq implementations
 
+## Interoperability with other frameworks
 * [ ] Compiler into WASM
 * [ ] Compiler into EVM
 * [ ] Compiler into Michelson
