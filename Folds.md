@@ -85,29 +85,30 @@ TODO: describe implementation
 
 ```
 let nat_prev = fun (n: Nat) =>
-	match n with
+  match n with
 	| Succ n1 => Some {Nat} n1
 	| Zero => None {Nat}
-	end in
+  end in
 
 let is_some_zero = fun (n: Nat) =>
 	match n with
   | Some Zero => True
   | _ => False
-end in
+  end in
 
 let nat_eq = fun (n : Nat) => fun (m : Nat) =>
   let z = Some {Nat} m in
-		let f = fun (res : Option Nat) => fun (n : Nat) =>
+  let f = fun (res : Option Nat) => fun (n : Nat) =>
       match res with
       | None => None
       | Some m1 => nat_prev m1
-			end in
-  let e = nat_foldl f z n in
+      end in
+  let folder = @nat_fold (Option Nat) in
+  let e = folder f z n in
   match e with
   | Some Zero => True
   | _ => False
-  end
+	end
 ```
 
 #### Fibonacci numbers
@@ -115,17 +116,16 @@ let nat_eq = fun (n : Nat) => fun (m : Nat) =>
 ```
 let fib = fun (n : Nat) =>
   let iter_fun =
-    fun (n: Nat) => fun (res : Product Int Int) =>
+    fun (res : Product Int Int) => fun (n: Nat) =>
       match res with
-      | Pair x y => let z = builtin add x y in
-      Pair {Int Int} z x
+      | Pair x y => let z = builtin add x y in Pair {Int Int} z x
       end
     in
   let zero = 0 in
   let one = 1 in
   let init_val = Pair {Int Int} one zero in
-  let res = nat_foldr iter_fun init_val n in
-  match res with
-	| Pair x y => x
-  end
+  let typed_folder = @nat_fold (Product Int Int) in
+  let folder = typed_folder iter_fun init_val in		
+  let res = folder n in
+  match res with | Pair x y => x end
 ```
