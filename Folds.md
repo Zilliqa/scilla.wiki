@@ -121,7 +121,7 @@ let fib = fun (n : Nat) =>
   let one = 1 in
   let init_val = Pair {Int Int} one zero in
   let res = nat_foldr iter_fun init_val n in
-	match res with
-	|	Pair x y => x
+  match res with
+	| Pair x y => x
   end
 ```
