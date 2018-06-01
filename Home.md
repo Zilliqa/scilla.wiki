@@ -6,8 +6,8 @@ This wiki collects the related specification documents and tutorials. It also ou
 
 * [Lexical grammar](Lexical)
 * [Syntax](Syntax)
-* [Built-in Types and Operations on Them](Scilla-Built-Ins)
 * [Structural Recursion and Folds](Folds)
+* [Built-in Types and Operations on Them](Scilla-Built-Ins)
 * [Cryptographic Primitives](Crypto)
 * [Runtime Semantics](Semantics)
 * [Type System](Type-System)
