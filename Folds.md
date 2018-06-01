@@ -77,12 +77,19 @@ TODO: describe implementation
 
 ### Polymorphic specifications for folds
 
-Notice that folds are _polymorphic functions_, as they can be instantiated with iterators of multiple different types. For instance, the type of `nat_fold` is `forall A, (A -> Nat -> A) -> A -> nat -> A`, where the type variable `A` accounts for the type of the accumulator and the final results. Therefore, before being applied to arguments, folds need to be instantiated with argument types (those might themselves be type variables, if a fold is used within a body of a polymorphically-typed function, binding another type variable). For instance, in one of the examples below, `nat_fold` is instantiated before it is applied as follows:
+Notice that folds are _polymorphic functions_, as they can be instantiated with iterators of multiple different types. For instance, the type of `nat_fold` is `forall 'T, ('T -> Nat -> 'T) -> 'T -> Nat -> 'T`, where the type variable `'T` accounts for the type of the accumulator and the final results. Therefore, before being applied to arguments, folds need to be instantiated with argument types (those might themselves be type variables, if a fold is used within a body of a polymorphically-typed function, binding another type variable). For instance, in one of the examples below, `nat_fold` is instantiated before it is applied as follows:
 
 ```
   let typed_folder = @nat_fold (Product Int Int) in
   let folder = typed_folder iter_fun init_val in
   (* Using folder as a function of type nat -> (Product Int Int) *)
+```
+
+Similarly, the types for folds over the lists are as follows:
+
+```
+list_foldl: forall 'A . forall 'B . ('B -> 'A -> 'B) -> 'B -> (List 'A) -> 'B
+list_foldr: forall 'A . forall 'B . ('A -> 'B -> 'B) -> 'B -> (List 'A) -> 'B
 ```
 
 ## Examples and Case Studies
@@ -136,4 +143,65 @@ let fib = fun (n : Nat) =>
   let folder = typed_folder iter_fun init_val in		
   let res = folder n in
   match res with | Pair x y => x end
+```
+
+### List examples
+
+#### Mapping a function over a list
+
+```
+let list_map = tfun 'A => tfun 'B =>
+  fun (f : 'A -> 'B) => fun (l : List 'A) =>
+  let folder = @list_foldl 'A 'B in
+  let init = Nil {'A} in
+  let iter = fun (z : 'B) => fun (h : 'A) =>
+    let h1 = f h in
+    Cons {'B} h1 z  		
+	in folder iter init l
+in
+
+let int_map = @list_map Int Int in
+let f = fun (i : Int) =>
+  let five = 5 in
+	builtin mul i five in
+
+let one = 1 in 
+let two = 2 in
+let three = 3 in
+
+let nil = Nil in
+let l1 = Cons {Int} three nil in
+let l2 = Cons {Int} two l1 in
+let l3 = Cons {Int} one l2 in
+
+int_map f l3
+```
+
+#### Product of integer numbers in a list
+
+```
+let list_product = 
+  fun (ls : List Int) => fun (acc : Int) =>
+  let iter =
+    fun (h : Int) => fun (res : Int) =>
+      let zero = 0 in
+      let b = builtin eq h zero in
+      match b with
+      | True => 0
+      | False => builtin mul h res
+      end
+  in
+  let rec_nat = @list_foldr Int Int in
+  rec_nat iter acc ls    
+in
+let one = 1 in 
+let two = 2 in
+let three = 3 in
+
+let nil = Nil in
+let l1 = Cons {Int} three nil in
+let l2 = Cons {Int} two l1 in
+let l3 = Cons {Int} one l2 in
+
+list_product l3 one
 ```
