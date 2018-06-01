@@ -116,7 +116,7 @@ let nat_eq = fun (n : Nat) => fun (m : Nat) =>
   match e with
   | Some Zero => True
   | _ => False
-	end
+  end
 ```
 
 #### Fibonacci numbers
