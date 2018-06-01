@@ -177,6 +177,18 @@ let l3 = Cons {Int} one l2 in
 int_map f l3
 ```
 
+Notice, though, that the resulting value is not type-correct:
+
+```
+(ADTValue Cons((TypeVar 'B))((IntLit 5)(ADTValue Cons((TypeVar 'B))((IntLit 10)(ADTValue Cons((TypeVar 'B))((IntLit 15)(ADTValue Nil((TypeVar 'B))()))))))),
+```
+
+This is due to the fact that the substitution of type variables is yet to be implemented, so the value features an unbound type variable `'b`. Once the type substitution is implemented, the runtime value will become:
+
+```
+(ADTValue Cons((TypeVar Int))((IntLit 5)(ADTValue Cons((TypeVar 'B))((IntLit 10)(ADTValue Cons((TypeVar Int))((IntLit 15)(ADTValue Nil((TypeVar Int))()))))))),
+```
+
 #### Product of integer numbers in a list
 
 ```
