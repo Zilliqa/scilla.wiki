@@ -77,6 +77,14 @@ TODO: describe implementation
 
 ### Polymorphic specifications for folds
 
+Notice that folds are _polymorphic functions_, as they can be instantiated with iterators of multiple different types. For instance, the type of `nat_fold` is `forall A, (A -> Nat -> A) -> A -> nat -> A`, where the type variable `A` accounts for the type of the accumulator and the final results. Therefore, before being applied to arguments, folds need to be instantiated with argument types (those might themselves be type variables, if a fold is used within a body of a polymorphically-typed function, binding another type variable). For instance, in one of the examples below, `nat_fold` is instantiated before it is applied as follows:
+
+```
+  let typed_folder = @nat_fold (Product Int Int) in
+  let folder = typed_folder iter_fun init_val in
+  (* Using folder as a function of type nat -> (Product Int Int) *)
+```
+
 ## Examples and Case Studies
 
 ### Examples with `Nat`
