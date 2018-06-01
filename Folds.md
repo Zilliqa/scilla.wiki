@@ -61,7 +61,7 @@ let nat_fold_right' f z n =
   h f z n
 ```
 
-These implementations are now ported to Scilla, which is extended with the `Fixpoint` operator (not accessible for client programs). While `Fixpoint` allows to implement general recursion, we only use it to implement structurally-recursive traversals (that provably terminate), provided in the library. 
+These implementations are now ported to Scilla as a single uniform `fold` (since they are equivalent, `fold_left` is adopted), which is extended with the `Fixpoint` operator (not accessible for client programs). While `Fixpoint` allows to implement general recursion, we only use it to implement structurally-recursive traversals (that provably terminate), provided in the library. 
 
 ## Folds for built-in ADTs
 
