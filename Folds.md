@@ -28,7 +28,7 @@ let rec nat_fold_right f z n =
       f n' res
 ```
 
-Even though they are equivalent, `nat_fold_left` makes it easier to implement "forward" iteration, which passes a modified accumulator further (i.e., the combination is performed on the forward step of the recursion), while `nat_fold_right` is better for "backwards" iteration, when the result is assembled based on what's accumulated in the later calls (i.e., the combination is performed on the backwards step of the recursion).
+Even though they are equivalent modulo the order of formals in `f`, (see the works by Danvy), `nat_fold_left` makes it easier to map the intuition "forward" iteration, which passes a modified accumulator further (i.e., the combination is performed on the forward step of the recursion), while `nat_fold_right` is better for "backwards" iteration, when the result is assembled based on what's accumulated in the later calls (i.e., the combination is performed on the backwards step of the recursion).
 
 ## Implementation of Fixpoints
 
@@ -71,7 +71,11 @@ These implementations are now ported to Scilla as a single uniform `fold` (since
 
 ### Lists
 
-### Polymorphic specifications
+For lists the two folds are not equivalent in general (it is only the case if the function `f` is associative).
+
+TODO: describe implementation
+
+### Polymorphic specifications for folds
 
 ## Examples and Case Studies
 
