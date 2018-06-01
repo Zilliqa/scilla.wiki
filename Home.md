@@ -4,7 +4,13 @@ This wiki collects the related specification documents and tutorials. It also ou
 
 ## Elements of Scilla Specification
 
-Coming soon
+* [Lexical grammar](Lexical)
+* [Syntax](Syntax)
+* [Built-in Operations](Scilla-Built-Ins)
+* [Cryptographic Primitives](Crypto)
+* [Structural Recursion and Folds](Folds)
+* [Runtime Semantics](Semantics)
+* [Type System](Type-System)
 
 ## Roadmap
 
