@@ -25,9 +25,24 @@ In the below description, `Any` can be `Int`, `String`, `Address`, `Hash` or `Ma
 
 * `put m k v`: Insert `Any k` key and value `Any v` into `Map m`. Returns a new `Map`.
 * `get m k`: In `Map m`, for key `Any k`, return the associated value as `Option Any v`. The returned value is `None` if `k` is not in the map `m`.
-* `remove`:
-* `contains`:
+* `remove`: Remove `Any k` key and it's associated value `Any v` from the map. Returns a new updated `Map`.
+* `contains`: Is `Any k` key and it's associated value `Any v` present in the map? Returns `Bool`.
+
 TODO: Implement iterators over maps -- what are they?
+
+#### Int
+
+For all `Int` operations, there are two `Int` inputs.
+
+* `eq i1 i2`: Is `i1` equal to `i2. Returns `Int`.
+* `add i1 i2`: Add integer values `i1` and `i2`. Returns `Int`.
+* `sub i1 i2`: Subtract `i2` from `i1`. Returns `Int`.
+* `mul i1 i2`: Integer product of `i1` and `i2`. Returns `Int`.
+* `lt i1 i2`: Is `i1` lesser than `i2`. Returns `Bool`.
+
+#### Addresses
+
+* `eq a1 a2`: Is `Address a1` equal to `Address a2`. Returns `Bool`.
 
 ## Algebraic Data Types
 
