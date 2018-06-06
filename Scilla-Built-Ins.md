@@ -44,6 +44,12 @@ For all `Int` operations, there are two `Int` inputs.
 
 * `eq a1 a2`: Is `Address a1` equal to `Address a2`. Returns `Bool`.
 
+#### Block Numbers
+
+* `eq b1 b2`: Is `BNum b1` equal to `BNum b2`. Returns `Bool`.
+* `blt b1 b2`: Is `BNum b1` less than `BNum b2`. Returns `Bool`.
+* `badd b1 i1`: Add `Int i1` to `BNum b1`. Returns `BNum`.
+
 ## Algebraic Data Types
 
 ### Recursion primitives
