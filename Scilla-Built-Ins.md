@@ -9,11 +9,25 @@ For built-in primitive data types and operations on them, check the following [i
 
 * `eq s1 s1` : Is `String s1` equal to `String s2`. Returns `Bool`.
 * `concat s1 s2` : Concatenate `String s1` with `String s2`. Returns `String`.
-* `substr s1 i2 i2` : Extract sub-string of `String s2` starting from position `Int i1` with length `Int i2`
+* `substr s1 i2 i2` : Extract sub-string of `String s2` starting from position `Int i1` with length `Int i2`. Returns `String`.
 
 #### Hashes
 
-* ...
+In the below description, `Any` can be `Int`, `String`, `Address` or `Hash`.
+
+* `eq h1 h2`: Is `Hash h1` equal to `Hash h2`. Returns `Bool`.
+* `dist h1 h2`: The distance between `Hash h1` and `Hash h2`. Returns `Int`.
+* `sha256 x` : The SHA256 hash of value `Any x`. Returns `Hash`.
+
+#### Maps
+
+In the below description, `Any` can be `Int`, `String`, `Address`, `Hash` or `Map`
+
+* `put m k v`: Insert `Any k` key and value `Any v` into `Map m`. Returns a new `Map`.
+* `get m k`: In `Map m`, for key `Any k`, return the associated value as `Option Any v`. The returned value is `None` if `k` is not in the map `m`.
+* `remove`:
+* `contains`:
+TODO: Implement iterators over maps -- what are they?
 
 ## Algebraic Data Types
 
@@ -40,14 +54,3 @@ Here we enumerate a series of functions, which are implemented as a part of the 
 * `sort` (should take a function for sorting, quadratic-complexity sort can be implemented via folds)
 * `nat_to_int`
 * More intuition can be taken from [OCaml Libraries](https://caml.inria.fr/pub/docs/manual-ocaml/libref/List.html)
-
-## Operations on `Map`s
-
-At the moment the following built-in operations are provided
-
-* `put`
-* `get`
-* `remove`
-* `contains`
-
-TODO: Implement iterators over maps -- what are they?
