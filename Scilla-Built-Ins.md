@@ -4,15 +4,12 @@ Here we enumerate the built-in data types and their operations, as well as the s
 
 For built-in primitive data types and operations on them, check the following [implementation](https://github.com/Zilliqa/scilla/blob/master/src/lang/eval/BuiltIns.ml).
 
-Textual description is coming soon.
-
-### Built-in operations to be implemented
-
+### Built-ins operations on primitive types currently supported
 #### Strings
 
-* String concatenation
-* Take prefix/suffix
-* ???
+* `eq s1 s1` : Is `String s1` equal to `String s2`. Returns `Bool`.
+* `concat s1 s2` : Concatenate `String s1` with `String s2`. Returns `String`.
+* `substr s1 i2 i2` : Extract sub-string of `String s2` starting from position `Int i1` with length `Int i2`
 
 #### Hashes
 
