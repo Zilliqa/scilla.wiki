@@ -31,7 +31,6 @@ In the below description, `Any` can be `Int`, `String`, `Address`, `Hash` or `Ma
 TODO: Implement iterators over maps -- what are they?
 
 * `map_to_list` - A map to a list of key-value pairs
-* `list_to_map` - a list of key-value pairs to map (fold-left, overwrite duplicates)
 
 #### Int
 
@@ -76,5 +75,8 @@ Here we enumerate a series of functions, which are implemented as a part of the 
 * `replicate` (a constant value `n` times)
 * `list_eq` (should take a function for equality)
 * `sort` (should take a function for sorting, quadratic-complexity sort can be implemented via folds)
-* `nat_to_int`
 * More intuition can be taken from [OCaml Libraries](https://caml.inria.fr/pub/docs/manual-ocaml/libref/List.html)
+
+* `list_to_map` - a list of key-value pairs to map (fold-left, overwrite duplicates)
+* `nat_to_int`
+
