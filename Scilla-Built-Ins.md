@@ -77,6 +77,8 @@ Here we enumerate a series of functions, which are implemented as a part of the 
 * `sort` (should take a function for sorting, quadratic-complexity sort can be implemented via folds)
 * More intuition can be taken from [OCaml Libraries](https://caml.inria.fr/pub/docs/manual-ocaml/libref/List.html)
 
+Some conversions:
+
 * `list_to_map` - a list of key-value pairs to map (fold-left, overwrite duplicates)
 * `nat_to_int`
 
