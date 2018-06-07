@@ -30,8 +30,8 @@ In the below description, `Any` can be `Int`, `String`, `Address`, `Hash` or `Ma
 
 TODO: Implement iterators over maps -- what are they?
 
-* `to_list` - A map to a list of key-value pairs
-* `to_map` - a list of key-value pairs to map (fold-left, overwrite duplicates)
+* `map_to_list` - A map to a list of key-value pairs
+* `list_to_map` - a list of key-value pairs to map (fold-left, overwrite duplicates)
 
 #### Int
 
