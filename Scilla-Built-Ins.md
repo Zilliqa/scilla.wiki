@@ -72,10 +72,22 @@ Here we enumerate a series of functions, which are implemented as a part of the 
 
 * `list_map`
 * `list_filter`
+* `list_head` -- returns option
+* `list_tail` -- returns option
+* `list_append`
+* `list_reverse` -- linear complexity via fold-right
+* `list_flatten`
 * `replicate` (a constant value `n` times)
 * `list_eq` (should take a function for equality)
-* `sort` (should take a function for sorting, quadratic-complexity sort can be implemented via folds)
-* More intuition can be taken from [OCaml Libraries](https://caml.inria.fr/pub/docs/manual-ocaml/libref/List.html)
+* `list_mem` (should take a function for equality) -- checks whether an element is in the list
+* `list_forall` (should take a predicate) -- checks whether all elements satisfy a predicate
+* `list_exists` (should take a predicate) -- checks whether some element satisfies a predicate
+* `list_sort` (should take a function for sorting, quadratic-complexity sort can be implemented via folds)
+* `list_find` 
+* `list_zip_with`
+* `list_zip`
+* `list_unzip`
+* More intuitions can be adopted from [OCaml Libraries](https://caml.inria.fr/pub/docs/manual-ocaml/libref/List.html)
 
 Some conversions:
 
