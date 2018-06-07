@@ -30,6 +30,9 @@ In the below description, `Any` can be `Int`, `String`, `Address`, `Hash` or `Ma
 
 TODO: Implement iterators over maps -- what are they?
 
+* `to_list` - A map to a list of key-value pairs
+* `to_map` - a list of key-value pairs to map (fold-left, overwrite duplicates)
+
 #### Int
 
 For all `Int` operations, there are two `Int` inputs.
@@ -70,7 +73,7 @@ Here we enumerate a series of functions, which are implemented as a part of the 
 
 * `list_map`
 * `list_filter`
-* `replicate`
+* `replicate` (a constant value `n` times)
 * `list_eq` (should take a function for equality)
 * `sort` (should take a function for sorting, quadratic-complexity sort can be implemented via folds)
 * `nat_to_int`
