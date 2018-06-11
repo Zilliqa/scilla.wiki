@@ -74,8 +74,8 @@ Here we enumerate a series of functions, which are implemented as a part of the 
 * `list_filter`
 * `list_head` -- returns option
 * `list_tail` -- returns option
-* `list_append`
-* `list_reverse` -- linear complexity via fold-right
+* `list_append` -- linear complexity (on first list) via fold-left
+* `list_reverse` -- linear complexity via fold-left
 * `list_flatten`
 * `replicate` (a constant value `n` times)
 * `list_eq` (should take a function for equality)
