@@ -78,6 +78,7 @@ Here we enumerate a series of functions, which are implemented as a part of the 
 * `list_reverse` -- linear complexity via fold-left
 * `list_flatten`
 * `replicate` (a constant value `n` times)
+* `list_length`
 * `list_eq` (should take a function for equality)
 * `list_mem` (should take a function for equality) -- checks whether an element is in the list
 * `list_forall` (should take a predicate) -- checks whether all elements satisfy a predicate
