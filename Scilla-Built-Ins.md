@@ -138,6 +138,10 @@ Here we enumerate a series of functions, which are implemented as a part of the 
 
    Convert a list `l : Pair 'A 'B` of `Pair`s into a `Pair` of lists. Linear complexity.
 
+* `list_nth` : `Int -> List 'A -> Option 'A`.
+
+   Returns `Some 'A` if n'th element exists in list. `None` otherwise. Linear complexity.
+
 * `nat_eq` : `Nat -> Nat -> Bool`.
 
    Compare two natural numbers (`Nat`) for equality.
