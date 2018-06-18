@@ -70,21 +70,62 @@ Check the [Tutorial](https://github.com/Zilliqa/scilla/wiki/Folds) for more intu
 
 Here we enumerate a series of functions, which are implemented as a part of the standard library via the built-in functions and recursion primitives. Those are going to be verified and made available for any Scilla program, so the clients wouldn't have to reinvent a wheel every time.
 
-* `list_map`
-* `list_filter`
-* `list_head` -- returns option
-* `list_tail` -- returns option
-* `list_append` -- linear complexity (on first list) via fold-left
-* `list_reverse` -- linear complexity via fold-left
-* `list_flatten`
-* `replicate` (a constant value `n` times)
-* `list_length`
-* `list_eq` (should take a function for equality)
-* `list_mem` (should take a function for equality) -- checks whether an element is in the list
-* `list_forall` (should take a predicate) -- checks whether all elements satisfy a predicate
-* `list_exists` (should take a predicate) -- checks whether some element satisfies a predicate
-* `list_sort` (should take a function for sorting, quadratic-complexity sort can be implemented via folds)
-* `list_find` 
+* `list_map` : `('A -> 'B) -> List 'A -> : List 'B`.
+
+   Apply `f : 'A -> 'B` to every element of `l : List 'A`. Linear complexity.
+
+* `list_filter` : `('A -> Bool) -> List 'A -> List 'A`.
+
+   Preserving the order of elements in `l : List 'A`, return new list containing only those elements that satisfy the predicate `f : 'A -> Bool`. Linear complexity.
+
+* `list_head` : `(List 'A) -> (Option 'A)`.
+
+   Return the head element of a list `l : List 'A` as `Some 'A`, `None` if `l` is `Nil` (the empty list).
+
+* `list_tail` : `(List 'A) -> (Option List 'A)`.
+
+   For input list `l : List 'A`, returns `Some l'`, where `l'` is `l` except for it's head; returns `Some Nil` if `l` has only one element; returns `None` if `l` is empty.
+
+* `list_append` : `(List 'A -> List 'A ->  List 'A)`.
+
+   Append the second list to the first one and return a new List. Linear complexity (on first list).
+
+* `list_reverse` : `(List 'A -> List 'A)`.
+
+   Return the reverse of the input list. Linear complexity.
+
+* `list_flatten` : `(List List 'A) -> List 'A`.
+
+  Concatenate a list of lists. Each element (List 'A) of the input (List List 'A) are all concatenated together (in the same order) to give the result. linear complexity over the total number of elements in all of the lists.
+
+* `list_length` : `List 'A -> Int`
+
+   Number of elements in list. Linear complexity.
+
+* `list_eq` : `('A -> 'A -> Bool) -> List 'A -> List 'A -> Bool`.
+
+   Takes a function `f : 'A -> 'A -> Bool` to compare elements of lists `l1 : List 'A` and `l2 : List 'A` and returns True iff all elements of the lists compare equal. Linear complexity.
+
+* `list_mem` : `('A -> 'A -> Bool) -> 'A -> List 'A -> Bool`.
+
+   Checks whether an element `a : 'A` is in the list `l : List'A`. `f : 'A -> 'A -> Bool` should be provided for equality comparison. Linear complexity.
+
+* `list_forall` : `('A -> Bool) -> List 'A -> Bool`.
+
+   Return True iff all elements of list `l : List 'A` satisfy predicate `f : 'A -> Bool`. Linear complexity.
+
+* `list_exists` : `('A -> Bool) -> List 'A -> Bool`.
+
+   Return True if at least one element of list `l : List 'A` satisfies predicate `f : 'A -> Bool`. Linear complexity.
+
+* `list_sort` : `('A -> 'A -> Bool) -> List 'A -> List 'A`.
+
+   Stable sort the input list `l : List 'A`. Function `flt : 'A -> 'A -> Bool` provided must return True iff its first argument is lesser-than its second argument.
+
+* `list_find` : `('A -> Bool) -> 'A -> 'A `.
+
+   Return `Some a`, where `a` is the first element of `l : List 'A` that satisfies the predicate `f : 'A -> Bool`. Returns `None` iff none of the elements in `l` satisfy `f`
+
 * `list_zip_with`
 * `list_zip`
 * `list_unzip`
