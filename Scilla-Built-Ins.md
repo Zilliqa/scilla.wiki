@@ -116,20 +116,27 @@ Here we enumerate a series of functions, which are implemented as a part of the 
 
 * `list_exists` : `('A -> Bool) -> List 'A -> Bool`.
 
-   Return True if at least one element of list `l : List 'A` satisfies predicate `f : 'A -> Bool`. Linear complexity.
+   Return True if at least one element of list `l : List 'A` satisfies predicate `f : 'A -> Bool`. Linear complexity. Linear complexity.
 
 * `list_sort` : `('A -> 'A -> Bool) -> List 'A -> List 'A`.
 
-   Stable sort the input list `l : List 'A`. Function `flt : 'A -> 'A -> Bool` provided must return True iff its first argument is lesser-than its second argument.
+   Stable sort the input list `l : List 'A`. Function `flt : 'A -> 'A -> Bool` provided must return True iff its first argument is lesser-than its second argument. Linear complexity.
 
 * `list_find` : `('A -> Bool) -> 'A -> 'A `.
 
-   Return `Some a`, where `a` is the first element of `l : List 'A` that satisfies the predicate `f : 'A -> Bool`. Returns `None` iff none of the elements in `l` satisfy `f`
+   Return `Some a`, where `a` is the first element of `l : List 'A` that satisfies the predicate `f : 'A -> Bool`. Returns `None` iff none of the elements in `l` satisfy `f`. Linear complexity.
 
-* `list_zip_with`
-* `list_zip`
-* `list_unzip`
-* More intuitions can be adopted from [OCaml Libraries](https://caml.inria.fr/pub/docs/manual-ocaml/libref/List.html)
+* `list_zip` : `List 'A -> List 'B -> List (Pair 'A 'B)`.
+
+  Combine corresponding elements of `m1 : List 'A` and `m2 : List 'B` into a `Pair` and return the resulting list. In case of different number of elements in the lists, the extra elements are ignored.
+
+* `list_zip_with` : `('A -> 'B -> 'C) -> List 'A -> List 'B -> List 'C *)`. Linear complexity.
+
+   Combine corresponding elements of `m1 : List 'A` and `m2 : List 'B` using `f : 'A -> 'B -> 'C` and return the resulting list of `'C`. In case of different number of elements in the lists, the extra elements are ignored.
+
+* `list_unzip` : `List (Pair 'A 'B) -> Pair (List 'A) (List 'B)`.
+
+   Convert a list `l : Pair 'A 'B` of `Pair`s into a `Pair` of lists. Linear complexity.
 
 Some conversions:
 
