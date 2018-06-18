@@ -138,8 +138,17 @@ Here we enumerate a series of functions, which are implemented as a part of the 
 
    Convert a list `l : Pair 'A 'B` of `Pair`s into a `Pair` of lists. Linear complexity.
 
+* `nat_eq` : `Nat -> Nat -> Bool`.
+
+   Compare two natural numbers (`Nat`) for equality.
+
 Some conversions:
 
-* `list_to_map` - a list of key-value pairs to map (fold-left, overwrite duplicates)
-* `nat_to_int`
+* `list_to_map` : `List (Pair 'A 'B) -> Map 'A 'B`
+
+   Convert a list (`l : Pair 'A 'B`) of key-val pairs into a map (`Map 'A 'B`), overwriting duplicates.
+
+* `nat_to_int` : `Nat -> Int`.
+
+   Convert a natural number `n : Nat` into an integer.
 
