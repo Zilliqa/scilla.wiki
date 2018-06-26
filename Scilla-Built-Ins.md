@@ -26,7 +26,7 @@ Keys can have types `IntX`, `UintX`, `String`, `Hash` or `Address`. Values can b
 * `put m k v`: Insert key `k` and value `v` into `Map m`. Returns a new `Map`.
 * `get m k`: In `Map m`, for key `k`, return the associated value as `Option v`. The returned value is `None` if `k` is not in the map `m`.
 * `remove k`: Remove key `k` and it's associated value `v` from the map. Returns a new updated `Map`.
-* `contains`: Is key `k` and it's associated value `v` present in the map? Returns `Bool`.
+* `contains k`: Is key `k` and it's associated value `v` present in the map? Returns `Bool`.
 
 TODO: Implement iterators over maps -- what are they?
 
