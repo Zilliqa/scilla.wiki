@@ -36,7 +36,7 @@ TODO: Implement iterators over maps -- what are they?
 
 For all `Int` operations, there are two `Int` inputs.
 
-* `eq i1 i2`: Is `i1` equal to `i2. Returns `Int`.
+* `eq i1 i2`: Is `i1` equal to `i2`. Returns `Bool`.
 * `add i1 i2`: Add integer values `i1` and `i2`. Returns `Int`.
 * `sub i1 i2`: Subtract `i2` from `i1`. Returns `Int`.
 * `mul i1 i2`: Integer product of `i1` and `i2`. Returns `Int`.
