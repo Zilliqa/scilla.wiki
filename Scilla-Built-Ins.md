@@ -13,7 +13,7 @@ For built-in primitive data types and operations on them, check the following [i
 
 #### Hashes
 
-In the below description, `Any` can be `IntX`, 'UintX', `String`, `Address` or `Hash`.
+In the below description, `Any` can be `IntX`, `UintX`, `String`, `Address` or `Hash`.
 
 * `eq h1 h2`: Is `Hash h1` equal to `Hash h2`. Returns `Bool`.
 * `dist h1 h2`: The distance between `Hash h1` and `Hash h2`. Returns `Uint128`.
@@ -21,7 +21,7 @@ In the below description, `Any` can be `IntX`, 'UintX', `String`, `Address` or `
 
 #### Maps
 
-In the below description, `Any` can be `IntX`, 'UintX', `String`, `Address`, `Hash` or `Map`
+In the below description, `Any` can be `IntX`, `UintX`, `String`, `Address`, `Hash` or `Map`
 
 * `put m k v`: Insert `Any k` key and value `Any v` into `Map m`. Returns a new `Map`.
 * `get m k`: In `Map m`, for key `Any k`, return the associated value as `Option Any v`. The returned value is `None` if `k` is not in the map `m`.
@@ -34,7 +34,7 @@ TODO: Implement iterators over maps -- what are they?
 
 #### IntX/UintX
 
-For all `IntX` and 'UintX'  operations, there are two integer inputs.
+For all `IntX` and `UintX`  operations, there are two integer inputs.
 
 * `eq i1 i2`: Is `i1` equal to `i2`. Returns `Bool`.
 * `add i1 i2`: Add integer values `i1` and `i2`. Returns an integer.
