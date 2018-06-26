@@ -9,19 +9,19 @@ For built-in primitive data types and operations on them, check the following [i
 
 * `eq s1 s1` : Is `String s1` equal to `String s2`. Returns `Bool`.
 * `concat s1 s2` : Concatenate `String s1` with `String s2`. Returns `String`.
-* `substr s1 i2 i2` : Extract sub-string of `String s2` starting from position `Int i1` with length `Int i2`. Returns `String`.
+* `substr s1 i2 i2` : Extract sub-string of `String s2` starting from position `Uint32 i1` with length `Uint32 i2`. Returns `String`.
 
 #### Hashes
 
-In the below description, `Any` can be `Int`, `String`, `Address` or `Hash`.
+In the below description, `Any` can be `IntX`, 'UintX', `String`, `Address` or `Hash`.
 
 * `eq h1 h2`: Is `Hash h1` equal to `Hash h2`. Returns `Bool`.
-* `dist h1 h2`: The distance between `Hash h1` and `Hash h2`. Returns `Int`.
+* `dist h1 h2`: The distance between `Hash h1` and `Hash h2`. Returns `Uint128`.
 * `sha256 x` : The SHA256 hash of value `Any x`. Returns `Hash`.
 
 #### Maps
 
-In the below description, `Any` can be `Int`, `String`, `Address`, `Hash` or `Map`
+In the below description, `Any` can be `IntX`, 'UintX', `String`, `Address`, `Hash` or `Map`
 
 * `put m k v`: Insert `Any k` key and value `Any v` into `Map m`. Returns a new `Map`.
 * `get m k`: In `Map m`, for key `Any k`, return the associated value as `Option Any v`. The returned value is `None` if `k` is not in the map `m`.
@@ -32,14 +32,14 @@ TODO: Implement iterators over maps -- what are they?
 
 * `map_to_list` - A map to a list of key-value pairs
 
-#### Int
+#### IntX/UintX
 
-For all `Int` operations, there are two `Int` inputs.
+For all `IntX` and 'UintX'  operations, there are two integer inputs.
 
 * `eq i1 i2`: Is `i1` equal to `i2`. Returns `Bool`.
-* `add i1 i2`: Add integer values `i1` and `i2`. Returns `Int`.
-* `sub i1 i2`: Subtract `i2` from `i1`. Returns `Int`.
-* `mul i1 i2`: Integer product of `i1` and `i2`. Returns `Int`.
+* `add i1 i2`: Add integer values `i1` and `i2`. Returns an integer.
+* `sub i1 i2`: Subtract `i2` from `i1`. Returns an integer.
+* `mul i1 i2`: Integer product of `i1` and `i2`. Returns an integer.
 * `lt i1 i2`: Is `i1` lesser than `i2`. Returns `Bool`.
 
 #### Addresses
@@ -50,7 +50,7 @@ For all `Int` operations, there are two `Int` inputs.
 
 * `eq b1 b2`: Is `BNum b1` equal to `BNum b2`. Returns `Bool`.
 * `blt b1 b2`: Is `BNum b1` less than `BNum b2`. Returns `Bool`.
-* `badd b1 i1`: Add `Int i1` to `BNum b1`. Returns `BNum`.
+* `badd b1 i1`: Add `UintX i1` to `BNum b1`. Returns `BNum`.
 
 ## Algebraic Data Types
 
