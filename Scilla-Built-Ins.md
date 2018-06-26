@@ -21,12 +21,12 @@ In the below description, `Any` can be `IntX`, `UintX`, `String`, `Address` or `
 
 #### Maps
 
-In the below description, `Any` can be `IntX`, `UintX`, `String`, `Address`, `Hash` or `Map`
+Keys can have types `IntX`, `UintX`, `String`, `Hash` or `Address`. Values can be of any type.
 
-* `put m k v`: Insert `Any k` key and value `Any v` into `Map m`. Returns a new `Map`.
-* `get m k`: In `Map m`, for key `Any k`, return the associated value as `Option Any v`. The returned value is `None` if `k` is not in the map `m`.
-* `remove`: Remove `Any k` key and it's associated value `Any v` from the map. Returns a new updated `Map`.
-* `contains`: Is `Any k` key and it's associated value `Any v` present in the map? Returns `Bool`.
+* `put m k v`: Insert key `k` and value `v` into `Map m`. Returns a new `Map`.
+* `get m k`: In `Map m`, for key `k`, return the associated value as `Option v`. The returned value is `None` if `k` is not in the map `m`.
+* `remove k`: Remove key `k` and it's associated value `v` from the map. Returns a new updated `Map`.
+* `contains`: Is key `k` and it's associated value `v` present in the map? Returns `Bool`.
 
 TODO: Implement iterators over maps -- what are they?
 
