@@ -98,7 +98,7 @@ Here we enumerate a series of functions, which are implemented as a part of the 
 
   Concatenate a list of lists. Each element (List 'A) of the input (List List 'A) are all concatenated together (in the same order) to give the result. linear complexity over the total number of elements in all of the lists.
 
-* `list_length` : `List 'A -> Int`
+* `list_length` : `List 'A -> Int32`
 
    Number of elements in list. Linear complexity.
 
@@ -138,7 +138,7 @@ Here we enumerate a series of functions, which are implemented as a part of the 
 
    Convert a list `l : Pair 'A 'B` of `Pair`s into a `Pair` of lists. Linear complexity.
 
-* `list_nth` : `Int -> List 'A -> Option 'A`.
+* `list_nth` : `Int32 -> List 'A -> Option 'A`.
 
    Returns `Some 'A` if n'th element exists in list. `None` otherwise. Linear complexity.
 
@@ -152,7 +152,7 @@ Some conversions:
 
    Convert a list (`l : Pair 'A 'B`) of key-val pairs into a map (`Map 'A 'B`), overwriting duplicates.
 
-* `nat_to_int` : `Nat -> Int`.
+* `nat_to_int` : `Nat -> Int32`.
 
    Convert a natural number `n : Nat` into an integer.
 
