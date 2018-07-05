@@ -152,7 +152,7 @@ Some conversions:
 
    Convert a list (`l : Pair 'A 'B`) of key-val pairs into a map (`Map 'A 'B`), overwriting duplicates.
 
-* `nat_to_int` : `Nat -> Int32`.
+* `nat_to_int` : `Nat -> Uint32`.
 
    Convert a natural number `n : Nat` into an integer.
 
