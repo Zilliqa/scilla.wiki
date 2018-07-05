@@ -27,10 +27,7 @@ Keys can have types `IntX`, `UintX`, `String`, `Hash` or `Address`. Values can b
 * `get m k`: In `Map m`, for key `k`, return the associated value as `Option v`. The returned value is `None` if `k` is not in the map `m`.
 * `remove k`: Remove key `k` and it's associated value `v` from the map. Returns a new updated `Map`.
 * `contains k`: Is key `k` and it's associated value `v` present in the map? Returns `Bool`.
-
-TODO: Implement iterators over maps -- what are they?
-
-* `map_to_list` - A map to a list of key-value pairs
+* `to_list m`: Convert `Map m` into a `List (Pair ('A) ('B))` where `'A` and `'B` are key and value types.
 
 #### IntX/UintX
 
