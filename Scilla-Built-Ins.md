@@ -31,13 +31,14 @@ Keys can have types `IntX`, `UintX`, `String`, `Hash` or `Address`. Values can b
 
 #### IntX/UintX
 
-For all `IntX` and `UintX`  operations, there are two integer inputs.
+For most `IntX` and `UintX`  operations, there are two integer inputs.
 
 * `eq i1 i2`: Is `i1` equal to `i2`. Returns `Bool`.
 * `add i1 i2`: Add integer values `i1` and `i2`. Returns an integer.
 * `sub i1 i2`: Subtract `i2` from `i1`. Returns an integer.
 * `mul i1 i2`: Integer product of `i1` and `i2`. Returns an integer.
 * `lt i1 i2`: Is `i1` lesser than `i2`. Returns `Bool`.
+* `to_nat i1`: Convert `Uint32` value to `Nat`.
 
 #### Addresses
 
@@ -143,7 +144,7 @@ Here we enumerate a series of functions, which are implemented as a part of the 
 
    Compare two natural numbers (`Nat`) for equality.
 
-Some conversions:
+Conversions:
 
 * `list_to_map` : `List (Pair 'A 'B) -> Map 'A 'B`
 
@@ -153,3 +154,12 @@ Some conversions:
 
    Convert a natural number `n : Nat` into an integer.
 
+* `to_uintX` and `to_intX` : `IntX/UintX -> Option IntX/UintX`. Conversion between integer types. All these
+  utilities return `Some IntX/UintX` on success, `None` otherwise. A conversion is said to succeed if the
+  source value can be represented in the destination type.
+
+* `intX_to_nat` and `uintX_to_nat` : `IntX/UintX -> Option Nat`
+
+  Convert signed and unsigned integers to `Nat`. Returns `Some Nat` on successful conversion, `None otherwise.
+  The built-in `to_nat` supports only converting `Uint32` values to `Nat`. Hence these wrappers succeed
+  only if the input value can be represented in `Uint32`.
