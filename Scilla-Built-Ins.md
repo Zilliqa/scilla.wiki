@@ -160,6 +160,6 @@ Conversions:
 
 * `intX_to_nat` and `uintX_to_nat` : `IntX/UintX -> Option Nat`
 
-  Convert signed and unsigned integers to `Nat`. Returns `Some Nat` on successful conversion, `None otherwise.
+  Convert signed and unsigned integers to `Nat`. Returns `Some Nat` on successful conversion, `None` otherwise.
   The built-in `to_nat` supports only converting `Uint32` values to `Nat`. Hence these wrappers succeed
   only if the input value can be represented in `Uint32`.
