@@ -19,5 +19,4 @@ This wiki collects the related specification documents and tutorials. It also ou
 ## Related documents
 
 * [Position paper](https://arxiv.org/abs/1801.00687)
-* [A paper with more examples](https://github.com/ilyasergey/scilla/blob/master/docs/temporal-isola18.pdf)
-* [Language specification in PDF (to be updated soon)](https://github.com/ilyasergey/scilla/blob/master/docs/scilla-spec.pdf) (WIP)
+* [A paper with more examples](http://ilyasergey.net/papers/temporal-isola18.pdf)
