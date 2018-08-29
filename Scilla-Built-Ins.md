@@ -13,11 +13,11 @@ For built-in primitive data types and operations on them, check the following [i
 
 #### Hashes
 
-In the below description, `Any` can be `IntX`, `UintX`, `String`, `Address` or `Hash`.
+Hash is represented by the data type `ByStr32`. In the below description, `Any` can be `IntX`, `UintX`, `String`, `ByStr20` or `ByStr32 `.
 
-* `eq h1 h2`: Is `Hash h1` equal to `Hash h2`. Returns `Bool`.
-* `dist h1 h2`: The distance between `Hash h1` and `Hash h2`. Returns `Uint128`.
-* `sha256 x` : The SHA256 hash of value `Any x`. Returns `Hash`.
+* `eq h1 h2`: Is `ByStr32 h1` equal to `ByStr32 h2`. Returns `Bool`.
+* `dist h1 h2`: The distance between `ByStr32 h1` and `ByStr32 h2`. Returns `Uint128`.
+* `sha256 x` : The SHA256 hash of value `Any x`. Returns `ByStr32 `.
 
 #### Maps
 
@@ -38,15 +38,16 @@ For most `IntX` and `UintX`  operations, there are two integer inputs.
 * `sub i1 i2`: Subtract `i2` from `i1`. Returns an integer.
 * `mul i1 i2`: Integer product of `i1` and `i2`. Returns an integer.
 * `div i1 i2`: Integer division of `i1` div `i2`. Returns an integer.
-* `rem i1 i2`: Integer reminder when `i1` is divided by `i2`. Returns an integer.
+* `rem i1 i2`: Integer remainder when `i1` is divided by `i2`. Returns an integer.
 * `lt i1 i2`: Is `i1` lesser than `i2`. Returns `Bool`.
 * `to_nat i1`: Convert `Uint32` value to `Nat`.
 
 Addition, subtraction, multiplication, division and reminder operations may raise integer overflow, underflow and division_by_zero errors.
 
 #### Addresses
+Addresses are represented by the data type `ByStr20`.
 
-* `eq a1 a2`: Is `Address a1` equal to `Address a2`. Returns `Bool`.
+* `eq a1 a2`: Is `ByStr20 a1` equal to `ByStr20 a2`. Returns `Bool`.
 
 #### Block Numbers
 
