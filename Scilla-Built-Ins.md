@@ -37,8 +37,12 @@ For most `IntX` and `UintX`  operations, there are two integer inputs.
 * `add i1 i2`: Add integer values `i1` and `i2`. Returns an integer.
 * `sub i1 i2`: Subtract `i2` from `i1`. Returns an integer.
 * `mul i1 i2`: Integer product of `i1` and `i2`. Returns an integer.
+* `div i1 i2`: Integer division of `i1` div `i2`. Returns an integer.
+* `rem i1 i2`: Integer reminder when `i1` is divided by `i2`. Returns an integer.
 * `lt i1 i2`: Is `i1` lesser than `i2`. Returns `Bool`.
 * `to_nat i1`: Convert `Uint32` value to `Nat`.
+
+Addition, subtraction, multiplication, division and reminder operations may raise integer overflow, underflow and division_by_zero errors.
 
 #### Addresses
 
