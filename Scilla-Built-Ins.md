@@ -21,7 +21,7 @@ Hash is represented by the data type `ByStr32`. In the below description, `Any` 
 
 #### Maps
 
-Keys can have types `IntX`, `UintX`, `String`, `Hash` or `Address`. Values can be of any type.
+Keys can have types `IntX`, `UintX`, `String`, `ByStr32` or `ByStr20`. Values can be of any type.
 
 * `put m k v`: Insert key `k` and value `v` into `Map m`. Returns a new `Map`.
 * `get m k`: In `Map m`, for key `k`, return the associated value as `Option v`. The returned value is `None` if `k` is not in the map `m`.
