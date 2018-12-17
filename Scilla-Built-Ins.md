@@ -43,7 +43,9 @@ For most `IntX` and `UintX`  operations, there are two integer inputs.
 * `div i1 i2`: Integer division of `i1` div `i2`. Returns an integer.
 * `rem i1 i2`: Integer remainder when `i1` is divided by `i2`. Returns an integer.
 * `lt i1 i2`: Is `i1` lesser than `i2`. Returns `Bool`.
-* `to_nat i1`: Convert `Uint32` value to `Nat`.
+* `pow i1 i2`: `i1` raised to the power `i2`. Returns an integer of `i1`'s type. `i2` is `Uint32`.
+* `to_nat i1`: Convert `Uint32 i1` value to `Nat`.
+* `to_(u)int(32/64/128/256)`: Convert a `UintX/IntX` value to another `UintX/IntX` value. Returns `Some IntX/UintX` if conversion succeeded, `None` otherwise.
 
 Addition, subtraction, multiplication, division and reminder operations may raise integer overflow, underflow and division_by_zero errors.
 
