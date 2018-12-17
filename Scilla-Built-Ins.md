@@ -11,9 +11,9 @@ For built-in primitive data types and operations on them, check the following [i
 * `concat s1 s2` : Concatenate `String s1` with `String s2`. Returns `String`.
 * `substr s1 i2 i2` : Extract sub-string of `String s2` starting from position `Uint32 i1` with length `Uint32 i2`. Returns `String`.
 
-#### Hashes
+#### Crypto
 
-Hash is represented by the data type `ByStr32`. In the below description, `Any` can be `IntX`, `UintX`, `String`, `ByStrX`.
+Hash is represented by the data type `ByStr32`. In the below description, `Any` can be `IntX`, `UintX`, `String`, `ByStrX` or `ByStr`
 
 * `eq h1 h2`: Is `ByStr32 h1` equal to `ByStr32 h2`. Returns `Bool`.
 * `dist h1 h2`: The distance between `ByStr32 h1` and `ByStr32 h2`. Returns `Uint128`.
@@ -21,6 +21,7 @@ Hash is represented by the data type `ByStr32`. In the below description, `Any` 
 * `schnorr_gen_key_pair`: Generate a private key / public key pair. Returns `Pair{ByStr32 ByStr33}`.
 * `schnorr_sign privK pubK m`: Signs a message `ByStr m` using the private and public keys `ByStr32 privK` and `ByStr33 pubK`. Returns the `ByStr64` signature.
 * `schnorr_verify pubK m sig`: Verifies that message `ByStr m` was signed by `ByStr32 pubK` with signature `ByStr64 sig`. Returns `Bool`.
+* `concat x1 x2`: Concatenate `x1 : ByStrX1` and `x2 : ByStrX2` to result in a `ByStr(X1+X2)` value.
 
 #### Maps
 
@@ -47,7 +48,7 @@ For most `IntX` and `UintX`  operations, there are two integer inputs.
 * `to_nat i1`: Convert `Uint32 i1` value to `Nat`.
 * `to_(u)int(32/64/128/256)`: Convert a `UintX/IntX` value to another `UintX/IntX` value. Returns `Some IntX/UintX` if conversion succeeded, `None` otherwise.
 
-Addition, subtraction, multiplication, division and reminder operations may raise integer overflow, underflow and division_by_zero errors.
+Addition, subtraction, multiplication, pow, division and reminder operations may raise integer overflow, underflow and division_by_zero errors.
 
 #### Addresses
 Addresses are represented by the data type `ByStr20`.
