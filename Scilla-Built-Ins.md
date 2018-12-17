@@ -10,6 +10,7 @@ For built-in primitive data types and operations on them, check the following [i
 * `eq s1 s1` : Is `String s1` equal to `String s2`. Returns `Bool`.
 * `concat s1 s2` : Concatenate `String s1` with `String s2`. Returns `String`.
 * `substr s1 i2 i2` : Extract sub-string of `String s2` starting from position `Uint32 i1` with length `Uint32 i2`. Returns `String`.
+* `to_string x1`: Convert `x1` to a string literal. Valid types of `x1` are `IntX`, `UintX`, `ByStrX` and `ByStr`.
 
 #### Crypto
 
