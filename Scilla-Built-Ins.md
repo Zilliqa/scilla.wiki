@@ -17,7 +17,7 @@ For built-in primitive data types and operations on them, check the following [i
 Hash is represented by the data type `ByStr32`. In the below description, `Any` can be `IntX`, `UintX`, `String`, `ByStrX` or `ByStr`
 
 * `eq h1 h2`: Is `ByStr32 h1` equal to `ByStr32 h2`. Returns `Bool`.
-* `dist h1 h2`: The distance between `ByStr32 h1` and `ByStr32 h2`. Returns `Uint128`.
+* `to_uint256 b`: Convert `b : ByStrX when X <= 32` into `uint256`.
 * `sha256hash x` : The SHA256 hash of value `Any x`. Returns `ByStr32 `.
 * `schnorr_gen_key_pair`: Generate a private key / public key pair. Returns `Pair{ByStr32 ByStr33}`.
 * `schnorr_sign privK pubK m`: Signs a message `ByStr m` using the private and public keys `ByStr32 privK` and `ByStr33 pubK`. Returns the `ByStr64` signature.
