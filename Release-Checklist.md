@@ -13,7 +13,7 @@
 
 3. Tag the commit on the master with a version string prefixed by 'v' (e.g., v3.2.1)
     - `git tag v3.2.1`
-    - `git push --tags                         # push tag to remote`
+    - `git push v3.2.1`  # push tag to remote`
 
 4. Create a new branch with the name "release-<major>.<minor>"
 
