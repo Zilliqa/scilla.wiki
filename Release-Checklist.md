@@ -15,6 +15,6 @@
     - `git tag v3.2.1`
     - `git push origin v3.2.1  # push tag to remote`
 
-4. Create a new branch with the name "release-<major>.<minor>"
+4. (Optional) Create a new branch with the name "release-<major>.<minor>" for future bug-fixes on the release.
 
 5. (Optional) Draft a new release on Github. Choose the existing tag v3.2.1 This will create a release on Github and notify users.
