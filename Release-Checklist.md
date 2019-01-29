@@ -6,5 +6,5 @@ Before tagging a commit on `master` and releasing a new version, make sure the f
 2. Dockerfile.slim
 3. Syntax.ml
 
-### Major Release
+### Minor Release
 1. Syntax.ml
