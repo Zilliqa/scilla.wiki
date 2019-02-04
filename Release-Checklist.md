@@ -16,7 +16,8 @@
 4. Thoroughly test `release-v3.2.1`, including end-to-end testing with the blockchain.
 
 5. 
-  a. No new features are to be allowed into a release branch, hot-fixes only. To push a hot-fix to a release branch, create a PR against the release branch (not `master`). Test the PR with the same rigour as in (4) above.
-  b. If applicable, cherry-pick or merge each hot-fix to `master`.
+    * No new features are to be allowed into a release branch, hot-fixes only. To push a hot-fix to a release branch, create a PR against the release branch (not `master`). Test the PR with the same rigour as in (4) above.
+
+    * If applicable, cherry-pick or merge each hot-fix to `master`.
 
 6. Once the release branch is ready, create a new release on GitHub against the tip of the branch, tagging it as `v3.2.1`. Add release notes if applicable.
