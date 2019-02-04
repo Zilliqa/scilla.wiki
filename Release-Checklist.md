@@ -1,4 +1,4 @@
-1. Update the following files:
+1. Update the following files on a branch `prerel-v3.2.1`:
 
    #### Major Release
 
@@ -9,12 +9,14 @@
    #### Minor Release
    1. Syntax.ml
 
-2. Create a pull-request on GitHub and merge it in master
+2. Create a pull-request on GitHub and merge it into master.
 
-3. Tag the commit on the master with a version string prefixed by 'v' (e.g., v3.2.1)
-    - `git tag v3.2.1`
-    - `git push origin v3.2.1  # push tag to remote`
+3. Create a release branch `release-v3.2.1` from `master`.
 
-4. (Optional) Create a new branch with the name "release-<major>.<minor>" for future bug-fixes on the release.
+4. Thoroughly test `release-v3.2.1`, including end-to-end testing with the blockchain.
 
-5. (Optional) Draft a new release on Github. Choose the existing tag v3.2.1 This will create a release on Github and notify users.
+5. 
+  a. No new features are to be allowed into a release branch, hot-fixes only. To push a hot-fix to a release branch, create a PR against the release branch (not `master`). Test the PR with the same rigour as in (4) above.
+  b. If applicable, cherry-pick or merge each hot-fix to `master`.
+
+6. Once the release branch is ready, create a new release on GitHub against the tip of the branch, tagging it as `v3.2.1`. Add release notes if applicable.
