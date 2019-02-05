@@ -13,7 +13,9 @@
 
 3. Create a release branch `release-v3.2.1` from `master`.
 
-4. Thoroughly test `release-v3.2.1`, including end-to-end testing with the blockchain.
+4. 
+    * Thoroughly test `release-v3.2.1`, including end-to-end testing with the blockchain.
+    * Clear Travis-CI cache before these tests, to ensure that latest opam packages are fetched and our code is tested against that.
 
 5. 
     * No new features are to be allowed into a release branch, hot-fixes only. To push a hot-fix to a release branch, create a PR against the release branch (not `master`). Test the PR with the same rigour as in (4) above.
