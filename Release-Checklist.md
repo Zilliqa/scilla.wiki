@@ -23,3 +23,5 @@
     * If applicable, cherry-pick or merge each hot-fix to `master`.
 
 6. Once the release branch is ready, create a new release on GitHub against the tip of the branch, tagging it as `v3.2.1`. Add release notes if applicable.
+  - Prepare release notes by filtering out commits since last the release: https://github.com/Zilliqa/scilla/compare
+  - List the current versions of all opam packages used. `opam show -f name,version package1 package2 ...`
