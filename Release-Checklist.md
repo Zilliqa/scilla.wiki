@@ -12,6 +12,12 @@
 2. Create a pull-request on GitHub and merge it into master.
 
 3. Create a release branch `release-v3.2.1` from `master`.
+```
+  $git checkout master # Checkout master
+  $git pull  # Get and merge the latest master from the repo
+  $git checkout -b release-v3.2.1 master # Create a new release branch
+  $git push origin release-v3.2.1 # Push the release branch to the repo
+```
 
 4. 
     * Thoroughly test `release-v3.2.1`, including end-to-end testing with the blockchain.
@@ -25,4 +31,4 @@
 6. Once the release branch is ready, create a new release on GitHub against the tip of the branch, tagging it as `v3.2.1`. Add release notes if applicable.
     * Prepare release notes by filtering out commits since the last release: https://github.com/Zilliqa/scilla/compare
     * List the current versions of all opam packages used. 
-      - `opam show -f name,version package1 package2 ...`
+      - `$opam show -f name,version package1 package2 ...`
