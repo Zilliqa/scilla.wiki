@@ -9,7 +9,7 @@ These instructions are for the Scilla team and may not apply to community contri
     - For build, docker and travis related changes: vaivaswatha, Gnnng and iantanwx
     - For changes to Scilla contracts in the testsuite: edisonljh, evesnow91, AmritKumar, vaivaswatha, jjcnn
     - For OCaml code changes: ilyasergey, vaivaswatha, jjcnn, anton-trunow, AmritKumar
-  - Once the PR is approved by a reviewer you can merge it. *Important* When merging the PR, be sure to select "Squash and Merge" in the GitHub UI. 
+  - Once the PR is approved by a reviewer you can merge it. _IMPORTANT_ When merging the PR, be sure to select "Squash and Merge" in the GitHub UI. 
 
 ![Squash and Merge](https://user-images.githubusercontent.com/1924134/31062559-73849c00-a6f9-11e7-8853-bfa7c9f52e4a.png)
   - Once your PR is merged, delete the branch you were working on. There is a button to delete the branch right after you merge. If you missed it, you can go to "branches" on the main repo page and delete it there.
