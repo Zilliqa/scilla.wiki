@@ -12,4 +12,5 @@ These instructions are for the Scilla team and may not apply to community contri
   - Once the PR is approved by a reviewer you can merge it. **IMPORTANT**: When merging the PR, be sure to select "Squash and Merge" in the GitHub UI. 
 
 ![Squash and Merge](https://user-images.githubusercontent.com/1924134/31062559-73849c00-a6f9-11e7-8853-bfa7c9f52e4a.png)
+  - In the rare scenario that you have another feature branch forking from the one you're about to merge, and want to avoid conflicts that will arise out of "squash-and-merging", you may do a normal merge. This is **NOT RECOMMENDED**.
   - Once your PR is merged, delete the branch you were working on. There is a button to delete the branch right after you merge. If you missed it, you can go to "branches" on the main repo page and delete it there.
