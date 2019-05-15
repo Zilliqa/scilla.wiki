@@ -1,6 +1,6 @@
   * To profile and view the profiling data, you need to compile our codebase with debug (line number) info.
     * To do that, you have to edit all the `dune` files in the `src/` directory (recursively) of Scilla and add the line `(ocamlopt_flags -g)`
-    * See `src/cpp/dune` for where to add the line. (as an example. It has `c_flags` added similarly) (edited) 
+    * See `src/cpp/dune` for where to add the line. (as an example. It has `c_flags` added similarly)
 then `make clean; make` to build from scratch.
 
   * You now have a build with debug info (line number info) in the executables.
