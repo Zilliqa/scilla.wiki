@@ -11,7 +11,7 @@
 
 2. Create a pull-request on GitHub and merge it into master.
 
-3. Create a release branch `release-v3.2.1` from `master` and tag an alpha release v3.2.1-alpha.0.
+3. Create a release branch `release-v3.2.1` from `master` and tag an alpha release `v3.2.1-alpha.0`.
 ```
   $git checkout master # Checkout master
   $git pull  # Get and merge the latest master from the repo
