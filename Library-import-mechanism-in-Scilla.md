@@ -4,7 +4,7 @@ Scilla supports deploying both libraries and contract, and each library or contr
 
 When Scilla encounters an `import Foo` construct (in either a library or a contract), it needs to find and load the library `Foo`. There are two mechanisms that it uses for this, one to facilitate ease of local development and the other one for the blockchain to fetch and provide libraries to Scilla.
 
-## Providing an init JSON
+## init JSON provided and found
 When an init.json is provided (to either the runner or the checker) **and** the init.json contains an entry as shown below:
 ```javascript
     {
