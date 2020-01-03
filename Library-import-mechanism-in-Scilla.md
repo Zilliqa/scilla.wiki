@@ -25,7 +25,7 @@ In this scenario, the library loader looks for `0x986556789012345678901234567890
 ## init JSON not provided or found
 To facilitate local development and to "simply" enable loading of standard libraries, when Scilla is not provided with an init JSON argument (Note: the argument is mandatory for the runner, but not checker) **OR** the init JSON provided does not contain a relevant `_extlibs` entry, then the library loading mechanism looks for `Foo.scillib` and loads it. If a `Foo.json` exists and it contains `_extlibs` entries for libraries imported inside `Foo`, the information is used for continuing the process.
 
-References: 
+## References: 
 
 - https://github.com/Zilliqa/scilla/pull/478
 - https://github.com/Zilliqa/scilla/pull/507
