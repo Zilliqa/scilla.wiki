@@ -30,4 +30,5 @@ To facilitate local development and to "simply" enable loading of standard libra
 - https://github.com/Zilliqa/scilla/pull/478
 - https://github.com/Zilliqa/scilla/pull/507
 - https://github.com/Zilliqa/scilla/pull/526
+- https://github.com/Zilliqa/scilla/pull/743
 - https://github.com/Zilliqa/scilla-docs/pull/77
