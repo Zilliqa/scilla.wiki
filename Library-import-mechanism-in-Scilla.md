@@ -20,7 +20,7 @@ When an init.json is provided (to either the runner or the checker) **and** the 
       ]
     }
 ```
-In this scenario, the library loader looks for `0x986556789012345678901234567890123456abcd.scillib` in it's `-libdir` path and loads that as library `Foo`. In the case of `Foo` itself importing more libraries, it also looks for `0x986556789012345678901234567890123456abcd.json`, treating it as the init JSON for `Foo` and continues the loading process with the same mechanism.
+In this scenario, the library loader looks for `0x986556789012345678901234567890123456abcd.scillib` in it's `-libdir` path and loads that as library `Foo`. In the case of `Foo` itself importing more libraries, it also looks for `0x986556789012345678901234567890123456abcd.json` (in the same place), treating it as the init JSON for `Foo` and continues the loading process with the same mechanism.
 
 ## init JSON not provided or not found
 To facilitate local development and to "simply" enable loading of standard libraries, when Scilla is not provided with an init JSON argument (Note: the argument is mandatory for the runner, but not checker) **OR** the init JSON provided does not contain a relevant `_extlibs` entry, then the library loading mechanism looks for `Foo.scillib` and loads it. Continuing the process for transitively loading imports, if `Foo.json` exists and it contains `_extlibs` entries for libraries imported inside `Foo`, the information is used for continuing the process.
