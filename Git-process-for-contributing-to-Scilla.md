@@ -5,7 +5,8 @@ These instructions are for the Scilla team and may not apply to community contri
     - If there is no associated GitHub Issue, don't worry about prefixing anything. Just choose a meaningful name for the branch
   - After the bug / feature is complete, create a pull request on GitHub.
     - If the PR has an associated Issue and if merging the PR should close the Issue, add the comment "resolves #XYZ" in the PR description (where XYZ is the Issue number). This will automatically close the Issue once the PR is merged.
-  - Add reviewers. Suggestions:
+  - Fix formatting issues. A Makefile target is provided to run `ocamlformat` and make the code standard conformant.Run `make fmt` to automatically achieve this. Non-conformant code will be flagged as errors by the CI. 
+  - Add reviewers. Suggestions ons:
     - For build, docker and travis related changes: vaivaswatha, Gnnng and iantanwx
     - For changes to Scilla contracts in the testsuite: edisonljh, evesnow91, AmritKumar, vaivaswatha, jjcnn
     - For OCaml code changes: ilyasergey, vaivaswatha, jjcnn, anton-trunov, AmritKumar
