@@ -35,5 +35,5 @@
 
 7. Since GitHub does not pack git submodules, tarballs containing the dependencies need to be manually created and uploaded as (binary) assets. One way to create those tarballs would be to copy the Scilla root directory, checkout the tag to be released, execute
     * `git clean -dfx; rm -rf _opam _build .git deps/libff/{build,install}`
-    * `zip scilla-<tag>.zip -r <scilla-copy>`
-    * `tar cfz scilla-<tag>.tar.gz <scilla-copy>`
+    * `zip scilla-<tag>.zip -r scilla-<tag>`
+    * `tar cfz scilla-<tag>.tar.gz scilla-<tag>`
