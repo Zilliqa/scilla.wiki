@@ -20,7 +20,7 @@ Can be passed via the “scilla-runner” JSON-RPC method as:
 ```
 {
   "jsonrpc": "2.0", 
-  "method": "scilla-runner", 
+  "method": "run", 
   “id” : 3, 
   "params": 
   {
