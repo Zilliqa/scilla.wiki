@@ -5,7 +5,7 @@
 With performance profiling experiments showing that the launch overhead of scilla-runner is about 25-30ms and given chain calls involve multiple executions of scilla-runner, there is a significant overhead to smart-contract execution in just process launch. To avoid this overhead, a persistent (continuously running) Scilla server process (called scilla-server) that accepts contract execution requests and executes the contract, providing output within the server process itself, is introduced. This ensures that the launch overhead is removed since the server is launched only once when the node boots up.
 
 ## Server API
-The server is a JSON-RPC server, providing two methos `run` and check`. The server will serve only one request at a time and is going to be single threaded.
+The server is a JSON-RPC server, providing two methos `run` and `check`. The server will serve only one request at a time and is going to be single threaded.
 
 Both method take a single parameter named “argv”, which will be a JSON array of strings. This parameter will hold all the arguments to be provided for this Scilla execution. The arguments will be identical to the command line arguments of the scilla-runner executable. 
 
