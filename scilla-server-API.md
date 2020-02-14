@@ -7,9 +7,9 @@ With performance profiling experiments showing that the launch overhead of scill
 ## Server API
 The server is a JSON-RPC server, providing two methos `run` and `check`. The server will serve only one request at a time and is going to be single threaded.
 
-Both method take a single parameter named “argv”, which will be a JSON array of strings. This parameter will hold all the arguments to be provided for this Scilla execution. The arguments will be identical to the command line arguments of the scilla-runner executable. 
+Both method take a single parameter named `argv`, which will be a JSON array of strings. This parameter will hold all the arguments to be provided for this Scilla execution. The arguments will be identical to the command line arguments of the scilla-runner executable. 
 
-Note: we use a single parameter JSON-RPC method, and not have the scilla-runner arguments  directly as part of the method arguments because “jsonrpccpp” does not support optional arguments (https://github.com/cinemast/libjson-rpc-cpp/issues/32)
+Note: we use a single parameter JSON-RPC method, and not have the scilla-runner arguments  directly as part of the method arguments because `jsonrpccpp` does not support optional arguments (https://github.com/cinemast/libjson-rpc-cpp/issues/32)
 
 Example:
 ```
