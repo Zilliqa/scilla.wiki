@@ -12,7 +12,9 @@ The method takes a single parameter named “argv”, which will be a JSON array
 Note: we use a single parameter JSON-RPC method, and not have the scilla-runner arguments  directly as part of the method arguments because “jsonrpccpp” does not support optional arguments (https://github.com/cinemast/libjson-rpc-cpp/issues/32)
 
 Example:
+```
 ./bin/scilla-runner -init tests/runner/crowdfunding/init.json -ipcaddress /tmp/zilliqa.sock -imessage tests/runner/crowdfunding/message_1.json -o output_1.json -iblockchain tests/runner/crowdfunding/blockchain_1.json -i tests/contracts/crowdfunding.scilla -libdir src/stdlib -gaslimit 8000 -balance 1000
+```
 
 Can be passed via the “scilla-runner” JSON-RPC method as:
 ```
