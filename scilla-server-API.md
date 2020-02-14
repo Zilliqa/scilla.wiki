@@ -34,5 +34,5 @@ The return value of this JSON-RPC method will be a JSON, identical to today’s 
 Such a method can be declared in jsonrpccpp as
 ```
 Procedure
-("scilla-runner", PARAMS_BY_NAME, JSON_OBJECT, “argv", JSON_ARRAY, NULL)
+("scilla-runner", PARAMS_BY_NAME, JSON_OBJECT, “argv", JSON_ARRAY, NULL);
 ```
