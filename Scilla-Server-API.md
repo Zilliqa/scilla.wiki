@@ -31,11 +31,12 @@ Can be passed via the “scilla-runner” JSON-RPC method as:
 
 ### Return value: 
 
-On success:
+####On success
 
 Conforming to the JSON-RPC standard, the response object's `result` field will be set. This value will again be a JSON, and will be identical to today’s output JSON emitted by scilla-runner/ scilla-checker. The `-jsonerrors` argument currently passed to the runner / checker is implicitly assumed.
 
-On failure:
+####On failure:
+
 Partially conforming to the JSON-RPC standard, the response-object's `error` field will be set. However, the `message` section of this error will not be "limited to a concise single sentence" as specified by the standard. It can either be a string or a JSON object itself. The client will need to handle both cases. In the case that the `message` is a JSON object, it will be identical to the error JSON emitted by scilla-checker / scilla-runner.
 
 The case of the `error`'s `message` section being just a string occurs **only** when an incorrect `-argv` (i.e., command line parameters through JSON-RPC) is passed. The error returned will be a command line parsing error will will not be a JSON, same as what the runners output today.
