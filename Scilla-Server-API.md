@@ -41,13 +41,88 @@ Partially conforming to the [JSON-RPC standard](https://www.jsonrpc.org/specific
 
 The case of the `error`'s `message` section being just a string occurs **only** when an incorrect `-argv` (i.e., command line parameters through JSON-RPC) is passed. The error returned will be a command line parsing error and will not be a JSON, same as what the runners output today.
 
-### Declaration in C++ code
+### Demo C++ client
 
-These JSON-RPC method can be declared in `jsonrpccpp` as
-```
-Procedure
-("run", PARAMS_BY_NAME, JSON_OBJECT, “argv", JSON_ARRAY, NULL);
-Procedure
-("check", PARAMS_BY_NAME, JSON_OBJECT, “argv", JSON_ARRAY, NULL);
+With `bin/scilla-server` from the Scilla repo running, `client.exe` built by the below code can be run as follows to mimic `scilla-runner` and `scilla-checker`.
 
 ```
+client.exe check tests/contracts/wallet_2.scilla -libdir src/stdlib -gaslimit 10000
+
+client.exe run  -init tests/runner/wallet_2/init.json -i tests/contracts/wallet_2.scilla -libdir src/stdlib -o /tmp/output.json -galimit 8000 -imessage tests/runner/wallet_2/message_7.json -iblockchain tests/runner/wallet_2/blockchain_7.json -istate tests/runner/wallet_2/state_7.json
+```
+
+<details>
+<summary>Makefile</summary>
+
+```Make
+CFLAGS=-ggdb3 -Wall -std=c++14
+LDFLAGS=-ljsoncpp -ljsonrpccpp-client -ljsonrpccpp-common
+
+client.exe : client.cpp
+        g++ ${CFLAGS} client.cpp -o client.exe ${LDFLAGS}
+```
+</details>
+
+<details>
+<summary>client.cpp</summary>
+
+```cpp
+
+#include <iostream>
+#include <string.h>
+#include <jsonrpccpp/client.h>
+#include <jsonrpccpp/client/connectors/unixdomainsocketclient.h>
+
+const char *SCILLA_SERVER_PATH = "/tmp/scilla-server.sock";
+int main(int argc, char *argv[])
+{
+  if (argc < 2 || !strcmp(argv[1], "-h") ||
+      !strcmp(argv[1], "-help") || !strcmp(argv[1], "--help"))
+  {
+    std::cerr << "Usage: " << argv[0] << " run|check ARGV...\n";
+    return EXIT_FAILURE;
+  }
+
+  std::string method = argv[1];
+  Json::Value params;
+  Json::Value &server_argv = params["argv"];
+  server_argv.size();
+  for (int i = 2; i < argc; i++) {
+    server_argv.append(argv[i]);
+  }
+
+  jsonrpc::UnixDomainSocketClient c(SCILLA_SERVER_PATH);
+  jsonrpc::Client client(c);
+
+  try {
+    Json::Value result = client.CallMethod(method, params);
+    // The result is a string that contains a JSON.
+    auto result_json_string = result.asString();
+#if 1
+    std::cout << result_json_string;
+#else
+    Json::Value scilla_output;
+    // To do any kind of processing on the result, it must be parsed.
+    if (!JSONUtils::GetInstance().convertStrtoJson(
+          result_json_string, scilla_output))
+    {
+      std::cerr << "Error parsing Scilla output JSON\n";
+      return EXIT_FAILURE;
+    }
+    std::cout << scilla_output.toStyledString();
+#endif
+    
+  } catch (jsonrpc::JsonRpcException &e) {
+    // if all the arguments were passed correctly to the server,
+    // e.GetMessage() will be a (parseable) JSON string. Otherwise
+    // it will be just an error message string describing the command
+    // line usage. For this demo client, we just print whatever it is.
+    std::cerr << e.GetMessage() << "\n";
+    return EXIT_FAILURE;
+  }
+
+  return EXIT_SUCCESS;
+}
+
+```
+</details>
