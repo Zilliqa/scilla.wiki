@@ -86,7 +86,6 @@ int main(int argc, char *argv[])
   std::string method = argv[1];
   Json::Value params;
   Json::Value &server_argv = params["argv"];
-  server_argv.size();
   for (int i = 2; i < argc; i++) {
     server_argv.append(argv[i]);
   }
