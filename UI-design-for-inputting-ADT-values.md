@@ -56,4 +56,29 @@ With a brief background on ADTs in Scilla, let's now proceed to design a UI to i
 The concrete type of an ADT is known prior to parsing its value. For example, `MyPAdt Int32` or `List Int32` represent a concrete ADT. Given the ADT description from `scilla-checker`, the IDE must first instantiate (specialize) this description, replacing the type variable (in this case `'A`) with the concrete type (`Int32` here). Unexpectedly, the number of type arguments to a polymorphic ADT must be equal to the length of the `tparams` field in the description JSON.
 
 ### Inputting a Scilla Value
+Below is a pseudo-code to input a Scilla value from the user, given its concrete type.
 
+```
+  Json get_input(ConcreteType t) {
+    if (t is primitive type) {
+       text = get_input_plain_text();
+       return Json (text);
+    } else {
+       // Concrete ADT
+       string constructors_names[];
+       foreach (c in t.tmap) {
+          constructor_names.append(t.tmap.cname);
+       }
+       constructor = get_input_from_menu(constructor_names);
+       Json value;
+       value["constructor"] = constructor;
+       value["argtypes"] = t.tmap[constructor].argtypes;
+       foreach (t' in t.tmap[constructor].argtypes) {
+         value["arguments"].append(get_input(t'));
+       }
+    }
+  }
+
+```
+
+I'm not entirely sure of the layout to present to the user, but it will, in some form, be a dynamically growing tree layout. Maybe, the simplest layout would be to present an empty skeleton JSON, and fill up the JSON, using menus for constructors and plain text fields for primitive types. The tree will grow as the user inputs more data.
