@@ -52,4 +52,9 @@ I suggest the reader to compare this information with the ADT definition of `Lis
 ## Inputting ADT values from a UI
 With a brief background on ADTs in Scilla, let's now proceed to design a UI to input ADT values from users and build a JSON from it.
 
+### Type instantiation
+The concrete type of an ADT is known prior to parsing its value. For example, `MyPAdt Int32` or `List Int32` represent a concrete ADT. Given the ADT description from `scilla-checker`, the IDE must first instantiate (specialize) this description, replacing the type variable (in this case `'A`) with the concrete type (`Int32` here). Unexpectedly, the number of type arguments to a polymorphic ADT must be equal to the length of the `tparams` field in the description JSON.
+
+### Inputting ADT value
+
 
