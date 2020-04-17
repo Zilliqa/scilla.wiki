@@ -38,23 +38,22 @@ While definitions of ADTs can be polymorphic, when a value is constructed the AD
 To enable tools (such as IDEs) to work with ADT values of a Scilla contract, `scilla-checker`, when provided the `-contractinfo` flag prints a detailed definition of all ADTs (including in-build ADTs) in the contract. The ADT information for `List` printed by `scilla-checker` is shown below:
 
 ```json
-      {
-        "tname": "List",
-        "tparams": [ "'A" ],
-        "tmap": [
-          { "cname": "Cons", "argtypes": [ "'A", "List ('A)" ] },
-          { "cname": "Nil", "argtypes": [] }
-        ]
-      }
+    {
+      "tname": "List",
+      "tparams": [ "'A" ],
+      "tmap": [
+        { "cname": "Cons", "argtypes": [ "'A", "List ('A)" ] },
+        { "cname": "Nil", "argtypes": [] }
+      ]
+    }
 ```
 I suggest the reader to compare this information with the ADT definition of `List` show above and ensure that the exact same information is present in both the descriptions.
 
-## Inputting ADT values from a UI
+## Inputting ADT Values from a UI
 With a brief background on ADTs in Scilla, let's now proceed to design a UI to input ADT values from users and build a JSON from it.
 
-### Type instantiation
+### Type Instantiation
 The concrete type of an ADT is known prior to parsing its value. For example, `MyPAdt Int32` or `List Int32` represent a concrete ADT. Given the ADT description from `scilla-checker`, the IDE must first instantiate (specialize) this description, replacing the type variable (in this case `'A`) with the concrete type (`Int32` here). Unexpectedly, the number of type arguments to a polymorphic ADT must be equal to the length of the `tparams` field in the description JSON.
 
-### Inputting ADT value
-
+### Inputting a Scilla Value
 
