@@ -82,3 +82,34 @@ Below is a pseudo-code to input a Scilla value from the user, given its concrete
 ```
 
 I'm not entirely sure of the layout to present to the user, but it will, in some form, be a dynamically growing tree layout. Maybe, the simplest layout would be to present an empty skeleton JSON, and fill up the JSON, using menus for constructors and plain text fields for primitive types. The tree will grow as the user inputs more data.
+
+The result of this algorithm, for example, for a `List Int64` type will look like:
+```
+{
+      "constructor": "Cons",
+      "argtypes": [
+        "Int64"
+      ],
+      "arguments": [
+        "0",
+        {
+          "constructor": "Cons",
+          "argtypes": [
+            "Int64"
+          ],
+          "arguments": [
+            "2",
+            {
+              "constructor": "Nil",
+              "argtypes": [
+                "Int64"
+              ],
+              "arguments": []
+            }
+          ]
+        }
+      ]
+    }
+```
+
+This list contains `[0,2]`. *Note*: While I treat `List` as any other ADT here(which it is), we make an exception for Scilla List values. The elements of a `List` can simply be specified as a JSON array. The IDE need not allow this exception though, to keep the UI uniform and simple. Scilla allows this exception because of the possibility of hand-written JSONs.
