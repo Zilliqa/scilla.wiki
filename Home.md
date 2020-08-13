@@ -20,3 +20,7 @@ This wiki collects the related specification documents and tutorials. It also ou
 
 * [Position paper](https://arxiv.org/abs/1801.00687)
 * [A paper with more examples](http://ilyasergey.net/papers/temporal-isola18.pdf)
+
+## Installation troubleshooting
+
+* [macOS-troubleshooting](macOS-troubleshooting)
