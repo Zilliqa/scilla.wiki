@@ -1,6 +1,6 @@
 # macOS troubleshooting
 
-## `VERSION` issue
+## `VERSION` issue, see [here](https://github.com/ocaml/ocaml/issues/9523)
 
 If you are experiencing build failures on macOS with error messages like the following ones
 ```
