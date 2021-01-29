@@ -16,3 +16,7 @@ If Scilla is installed via opam, it can be used like so:
 ```
 
 where `-libdir "$(opam var scilla:lib)/stdlib"` specifies the path to the standard library modules.
+
+## Relevant issues
+
+- https://github.com/Zilliqa/scilla/issues/818
