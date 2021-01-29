@@ -1,6 +1,6 @@
-* The Scilla Standard Library
+# The Scilla Standard Library
 
-** Adding new module
+## Adding new module
 
 To add a new module to the standard library:
 
