@@ -19,4 +19,4 @@ where `-libdir "$(opam var scilla:lib)/stdlib"` specifies the path to the standa
 
 ## Relevant issues
 
-- https://github.com/Zilliqa/scilla/issues/818
+- Status of the standard library in Scilla v1.0: https://github.com/Zilliqa/scilla/issues/818
