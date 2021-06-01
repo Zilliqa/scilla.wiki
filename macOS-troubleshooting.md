@@ -14,3 +14,5 @@ Then removing `VERSION` files from your opam switches should help:
 ```shell
 find $(opam var --safe --strict root) -type f -name VERSION -exec rm {} \;
 ```
+
+**Update**: looks like this issue is fixed since OCaml 4.12.
