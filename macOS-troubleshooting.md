@@ -44,3 +44,16 @@ find $(opam var --safe --strict root) -type f -name VERSION -exec rm {} \;
 *Note*: the above command works for global switches only, if you are using a local switch, change the command accordingly.
 
 **Update**: looks like this issue is fixed since OCaml 4.12.
+
+## OpenSSL-related build errors
+
+If you see an error like the following one
+
+```
+/usr/local/Cellar/openssl@3/3.0.0/include/openssl/ec.h:174:1: note: 'EC_GROUP_clear_free'
+      has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0 void EC_GROUP_clear_free(EC_GROUP *group);
+...
+```
+
+you will need to install OpenSSL v1.1 as at the moment of writing Scilla does not support OpenSSL v3.0.
