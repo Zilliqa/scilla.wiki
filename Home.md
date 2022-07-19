@@ -2,6 +2,13 @@
 
 This wiki collects the related specification documents and tutorials. It also outlines the current project development status.
 
+## Useful links
+
+* Website: <https://scilla-lang.org>
+* [Community Scilla Cookbook](https://scilla-cookbook.org)
+* [Scilla Web IDE](https://ide.zilliqa.com/#/)
+* [Scilla plugin for VS Code](https://github.com/as1ndu/vscode-scilla)
+
 ## Elements of Scilla Specification
 
 * [Lexical grammar](Lexical)
