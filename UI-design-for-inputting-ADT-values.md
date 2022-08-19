@@ -1,5 +1,8 @@
 # UI design for inputting ADT values
 
+XXX: There is a tool to do it: https://github.com/Zilliqa/scilla-json-utils.
+Perhaps we should implement it in Scilla.
+
 ## Introduction:
 This document proposes a UI for easy entry of Scilla ADT values, which are to be provided as inputs (in the form serialized JSONs) to Scilla. The document assumes that all primitive typed values (`IntX`, `String`, etc) are entered as plain text.
 
