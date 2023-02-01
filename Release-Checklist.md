@@ -18,7 +18,7 @@
   $git checkout -b release-v3.2.1 master # Create a new release branch
   $git push origin release-v3.2.1 # Push the release branch to the repo
   $git tag v3.2.1-alpha.0
-  $git push origin v3.2.1-alpha-0
+  $git push origin v3.2.1-alpha.0
 ```
 
 4. 
